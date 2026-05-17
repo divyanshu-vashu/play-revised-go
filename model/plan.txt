@@ -1,0 +1,18 @@
+
+
+
+todo
+id text done
+
+user 
+uuid name email 
+
+user_todo
+user_id todo_id
+
+
+"clickhouse_host": "localhost",
+    "clickhouse_port": "8123",
+    "clickhouse_user": "default",
+
+    

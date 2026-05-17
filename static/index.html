@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+<body>
+    <div id="app">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h1>Todo App</h1>
+            <div>
+                <span id="user-email" style="margin-right: 15px; color: #666;"></span>
+                <button id="logout-btn" style="padding: 8px 16px; background: #e74c3c; color: white; border: none; border-radius: 6px; cursor: pointer;">Logout</button>
+            </div>
+        </div>
+        <div id="todo-container">
+            <!-- Todo items will be rendered here -->
+             <!-- form for adding new todo -->
+             <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="Add a new todo">
+                <button type="submit">Add</button>
+             </form>
+        </div>
+        <!-- list of todo items -->
+        <div id="todo-list">
+            <!-- fetch from localhost:8080/list-todos -->
+             <h1>list of todos</h1>
+             <div id="todo-items">
+             </div>
+        </div>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
